@@ -1,4 +1,12 @@
-<p align="center"><img src="docs/kngdw-logo.png" alt="KNGDW" width="420"></p>
+<p align="center"><img src="docs/banner.png" alt="KNGDW: Persian RTL templates and tools" width="100%"></p>
+
+<p align="center">
+<a href="https://kngdw.surge.sh"><img alt="Website" src="https://img.shields.io/badge/site-kngdw.surge.sh-2bff5a?style=flat-square&labelColor=050505"></a>
+<a href="https://t.me/KNGDW"><img alt="Telegram channel" src="https://img.shields.io/badge/telegram-@KNGDW-2bff5a?style=flat-square&labelColor=050505&logo=telegram&logoColor=white"></a>
+<a href="LICENSE"><img alt="MIT license (free samples)" src="https://img.shields.io/badge/free%20samples-MIT-9dffb4?style=flat-square&labelColor=050505"></a>
+<img alt="No build step" src="https://img.shields.io/badge/build%20step-none-9c9c9c?style=flat-square&labelColor=050505">
+<img alt="RTL" src="https://img.shields.io/badge/direction-RTL-9c9c9c?style=flat-square&labelColor=050505">
+</p>
 
 <h3 align="center">Persian (Farsi) RTL business templates &amp; tools — landing pages, resume builder, Instagram post studio, invoice &amp; contract kit, QR menu, Jalali content calendar, email/SMS texts, portfolio builder, Telegram shop bot</h3>
 
@@ -44,6 +52,16 @@ All product pages: **https://kngdw.surge.sh** (English page: https://kngdw.surge
 </p>
 
 <p align="center"><img src="docs/home-mobile.png" width="260" alt="KNGDW mobile site with bottom navigation"></p>
+
+## Quick start (free templates)
+
+```bash
+git clone https://github.com/KNGDW/persian-rtl-business-templates.git
+cd persian-rtl-business-templates/free/landing-starter
+# open index.html in a browser, edit the text and the four CSS variables, then upload the folder anywhere
+```
+
+No build step, no dependencies. Each template folder bundles the Vazirmatn font and its own README.
 
 ## Free templates (MIT) in this repo
 
