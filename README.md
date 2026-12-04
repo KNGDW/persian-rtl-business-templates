@@ -4,6 +4,7 @@
 
 <p align="center">
 <a href="https://kngdw.surge.sh">Live store &amp; demos</a> ·
+<a href="https://t.me/KNGDW">Channel @KNGDW</a> ·
 <a href="https://t.me/KNGDWorderbot">Order on Telegram @KNGDWorderbot</a> ·
 <a href="#فارسی">فارسی</a>
 </p>
@@ -103,7 +104,7 @@ All product pages: **https://kngdw.surge.sh** (English page: https://kngdw.surge
 
 ## خرید
 
-در تلگرام به **[@KNGDWorderbot](https://t.me/KNGDWorderbot)** پیام بدهید و نام محصول را بنویسید. پرداخت تومانی (کارت‌به‌کارت) یا تتر؛ فایل بعد از تأیید پرداخت در تلگرام ارسال می‌شود، همراه ۳۰ روز پشتیبانی.
+کانال: **[@KNGDW](https://t.me/KNGDW)**. برای خرید در تلگرام به **[@KNGDWorderbot](https://t.me/KNGDWorderbot)** پیام بدهید و نام محصول را بنویسید. پرداخت تومانی (کارت‌به‌کارت) یا تتر؛ فایل بعد از تأیید پرداخت در تلگرام ارسال می‌شود، همراه ۳۰ روز پشتیبانی.
 
 ## نکته‌ها
 
