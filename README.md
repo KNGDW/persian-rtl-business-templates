@@ -4,7 +4,7 @@
 
 <p align="center">
 <a href="https://kngdw.surge.sh">Live store &amp; demos</a> ·
-<a href="https://t.me/KNGDWorderbot">Buy / ask on Telegram @KNGDWorderbot</a> ·
+<a href="https://t.me/KNGDWorderbot">Order on Telegram @KNGDWorderbot</a> ·
 <a href="#فارسی">فارسی</a>
 </p>
 
