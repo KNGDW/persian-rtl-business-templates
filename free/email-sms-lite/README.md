@@ -127,3 +127,6 @@ MIT licensed sample from KNGDW's paid pack of 36 scenarios. Variables in braces,
 **SMS (formal):** {برند}: در حوزه {محصول} فعالیم. همکاری؟ {لینک}
 
 **SMS (friendly):** {نام} جان، {برند} در حوزه {محصول} کار می‌کند: {لینک}
+
+---
+More: https://kngdw.surge.sh · https://t.me/KNGDW

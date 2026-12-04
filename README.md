@@ -45,10 +45,17 @@ All product pages: **https://kngdw.surge.sh** (English page: https://kngdw.surge
 
 <p align="center"><img src="docs/home-mobile.png" width="260" alt="KNGDW mobile site with bottom navigation"></p>
 
-## Free samples (MIT) in this repo
+## Free templates (MIT) in this repo
 
-- [`free/landing-starter`](free/landing-starter) — a minimal RTL Persian landing page (single HTML file + Vazirmatn). Change four CSS variables, edit the text, upload anywhere.
-- [`free/email-sms-lite`](free/email-sms-lite) — 6 Persian email + SMS scenarios (formal and friendly) from the 36-scenario pack.
+All free, no signup, plain HTML/CSS (Vazirmatn font bundled). Open `index.html`, edit, upload anywhere.
+
+- [`free/landing-starter`](free/landing-starter): a minimal RTL Persian landing page (single HTML file). Change four CSS variables, edit the text, upload.
+- [`free/link-in-bio`](free/link-in-bio): a dark, mobile-first link hub for Instagram/Telegram bios. No JavaScript.
+- [`free/coming-soon`](free/coming-soon): a "coming soon" page with a Persian-digit countdown.
+- [`free/pricing-faq`](free/pricing-faq): three pricing cards plus an accessible FAQ (`<details>`), light and dark mode.
+- [`free/email-sms-lite`](free/email-sms-lite): 6 Persian email + SMS scenarios (formal and friendly) from the 36-scenario pack.
+
+Prefer a single download? Get the **Free Starter Kit** (all of the above in one ZIP) from the Telegram channel [@KNGDW](https://t.me/KNGDW) via [@KNGDWorderbot](https://t.me/KNGDWorderbot) → "Free gift".
 
 ## How to buy
 
@@ -65,7 +72,7 @@ All product pages: **https://kngdw.surge.sh** (English page: https://kngdw.surge
 
 ## Topics
 
-`persian` `farsi` `rtl` `landing-page` `html-template` `templates` `telegram-bot` `qr-menu` `resume-builder` `invoice` `jalali` `vazirmatn` `instagram` `content-calendar` `iran`
+`persian` `farsi` `rtl` `landing-page` `link-in-bio` `coming-soon` `pricing-page` `html-template` `templates` `telegram-bot` `qr-menu` `resume-builder` `invoice` `jalali` `vazirmatn` `instagram` `content-calendar` `iran`
 
 ---
 
@@ -97,10 +104,15 @@ All product pages: **https://kngdw.surge.sh** (English page: https://kngdw.surge
 | ۳۶ متن آماده ایمیل و پیامک | ۹۹٬۰۰۰ | ۴ |
 | سازنده سایت نمونه‌کار فریلنسر | ۲۴۹٬۰۰۰ | ۸ |
 
-## نمونه رایگان در همین مخزن
+## قالب‌های رایگان در همین مخزن (MIT)
 
 - `free/landing-starter`: یک لندینگ فارسی ساده؛ چهار متغیر رنگ را عوض کنید، متن را بنویسید و آپلود کنید.
+- `free/link-in-bio`: صفحه‌ی لینک‌های شخصی برای بیو اینستاگرام و تلگرام.
+- `free/coming-soon`: صفحه‌ی «به‌زودی» با شمارش معکوس فارسی.
+- `free/pricing-faq`: کارت‌های تعرفه و پرسش‌های پرتکرار (حالت روشن و تاریک).
 - `free/email-sms-lite`: ۶ سناریوی ایمیل و پیامک از بسته ۳۶تایی.
+
+همه‌ی این‌ها در یک فایل: **بسته‌ی شروع رایگان** را از ربات [@KNGDWorderbot](https://t.me/KNGDWorderbot) با دکمه‌ی «هدیه‌ی رایگان» بگیرید (عضویت در کانال [@KNGDW](https://t.me/KNGDW) لازم است).
 
 ## خرید
 

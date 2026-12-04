@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تعرفه‌ها | نام برند شما</title>
+<meta name="description" content="تعرفه خدمات و پاسخ پرسش‌های پرتکرار.">
+<style>
+/* KNGDW free pricing + FAQ section, MIT. Pure HTML/CSS (FAQ uses <details>, no JavaScript). Replace the text and prices. */
+@font-face{font-family:Vazirmatn;src:url(fonts/Vazirmatn-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Vazirmatn;src:url(fonts/Vazirmatn-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{--accent:#16a34a;--ink:#101312;--paper:#fafaf8;--card:#fff;--line:#e6e4dc;--muted:#5d625f}
+@media (prefers-color-scheme:dark){:root{--accent:#2bff5a;--ink:#eef3ef;--paper:#0d100e;--card:#161a17;--line:#ffffff1a;--muted:#a1ada6}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Vazirmatn,Tahoma,sans-serif;background:var(--paper);color:var(--ink);line-height:1.9}
+.w{max-width:980px;margin:auto;padding:56px 20px}
+h1,h2{text-align:center}h1{font-size:clamp(26px,4.5vw,40px);margin-bottom:6px}
+.sub{text-align:center;color:var(--muted);margin-bottom:34px}
+.plans{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));align-items:stretch}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column}
+.plan.hot{border:2px solid var(--accent);position:relative}
+.plan .badge{position:absolute;top:-14px;inset-inline-start:20px;background:var(--accent);color:#04210c;font-size:13px;font-weight:700;border-radius:99px;padding:1px 14px}
+.plan h3{font-size:20px}
+.price{font-size:32px;font-weight:700;margin:8px 0}.price small{font-size:14px;font-weight:400;color:var(--muted)}
+.plan ul{list-style:none;margin:10px 0 22px;color:var(--muted);flex:1}
+.plan li{padding-inline-start:26px;position:relative}
+.plan li::before{content:"✓";position:absolute;inset-inline-start:0;color:var(--accent);font-weight:700}
+.btn{display:block;text-align:center;text-decoration:none;font-weight:700;padding:11px;border-radius:12px;border:1.5px solid var(--accent);color:var(--accent)}
+.hot .btn{background:var(--accent);color:#04210c}
+.btn:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+h2{margin:56px 0 18px;font-size:26px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;padding:2px 18px}
+summary{cursor:pointer;font-weight:700;padding:12px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::after{content:"+";color:var(--accent);font-size:22px;line-height:1.4}
+details[open] summary::after{content:"−"}
+details p{color:var(--muted);padding-bottom:14px}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:0 0 36px}footer a{color:var(--accent)}
+</style>
+</head>
+<body>
+<main class="w">
+<h1>تعرفه‌ها</h1>
+<p class="sub">قیمت‌ها نمونه‌اند؛ عدد و ویژگی‌ها را با کار خودتان عوض کنید.</p>
+<section class="plans" aria-label="تعرفه‌ها">
+<article class="plan"><h3>پایه</h3><div class="price">۲۹۰٬۰۰۰ <small>تومان</small></div>
+<ul><li>ویژگی اول</li><li>ویژگی دوم</li><li>پشتیبانی ایمیلی</li></ul><a class="btn" href="#contact">انتخاب</a></article>
+<article class="plan hot"><span class="badge">پیشنهادی</span><h3>حرفه‌ای</h3><div class="price">۷۹۰٬۰۰۰ <small>تومان</small></div>
+<ul><li>همه موارد پایه</li><li>ویژگی سوم</li><li>ویژگی چهارم</li><li>پشتیبانی تلگرامی</li></ul><a class="btn" href="#contact">انتخاب</a></article>
+<article class="plan"><h3>سازمانی</h3><div class="price">تماس بگیرید</div>
+<ul><li>همه موارد حرفه‌ای</li><li>سفارشی‌سازی</li><li>قرارداد اختصاصی</li></ul><a class="btn" href="#contact">درخواست مشاوره</a></article>
+</section>
+<h2>پرسش‌های پرتکرار</h2>
+<details><summary>پرداخت چگونه انجام می‌شود؟</summary><p>اینجا روش‌های پرداخت خودتان را بنویسید: کارت‌به‌کارت، درگاه، یا هر روش دیگر.</p></details>
+<details><summary>پس از پرداخت چقدر طول می‌کشد؟</summary><p>زمان تحویل واقعی را بنویسید. وعده‌ای بدهید که بتوانید به آن عمل کنید.</p></details>
+<details><summary>پشتیبانی دارد؟</summary><p>مشخص کنید پشتیبانی چه مدت و از چه راهی (تلگرام، ایمیل) انجام می‌شود.</p></details>
+<details><summary>شرایط لغو یا بازگشت وجه چیست؟</summary><p>قوانین خودتان را شفاف و کوتاه بنویسید تا مشتری پیش از خرید بداند.</p></details>
+<p id="contact" style="text-align:center;margin-top:40px"><a class="btn" style="display:inline-block;padding:11px 34px" href="https://t.me/your_id">پیام در تلگرام</a></p>
+</main>
+<footer>ساخته‌شده با قالب رایگان <a href="https://kngdw.surge.sh">KNGDW</a></footer>
+</body>
+</html>

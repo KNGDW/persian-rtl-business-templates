@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>به‌زودی | نام برند شما</title>
+<meta name="description" content="سایت ما به‌زودی راه‌اندازی می‌شود. برای خبر شدن، ما را در تلگرام دنبال کنید.">
+<style>
+/* KNGDW free coming-soon page, MIT. Set the launch date in data-launch (ISO format). Without JavaScript the page simply shows the message. */
+@font-face{font-family:Vazirmatn;src:url(fonts/Vazirmatn-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Vazirmatn;src:url(fonts/Vazirmatn-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{--accent:#2bff5a;--bg:#0a0c0b;--ink:#eef3ef}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Vazirmatn,Tahoma,sans-serif;background:var(--bg);color:var(--ink);min-height:100vh;display:grid;place-items:center;text-align:center;line-height:1.9;padding:24px;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:44px 44px}
+.box{max-width:640px}
+.tag{display:inline-block;border:1px solid var(--accent);color:var(--accent);border-radius:99px;padding:2px 14px;font-size:14px;margin-bottom:18px}
+h1{font-size:clamp(30px,6vw,52px);line-height:1.4;margin-bottom:10px}
+p{color:#a9b4ad;font-size:18px}
+.cd{display:flex;gap:12px;justify-content:center;margin:30px 0;direction:ltr}
+.cd div{min-width:78px;padding:14px 6px;border-radius:14px;background:#ffffff0a;border:1px solid #ffffff18}
+.cd b{display:block;font-size:34px;color:var(--accent);font-variant-numeric:tabular-nums;line-height:1.2}
+.cd span{font-size:13px;color:#8da095}
+.btn{display:inline-block;background:var(--accent);color:#04210c;font-weight:700;text-decoration:none;padding:12px 30px;border-radius:12px}
+.btn:focus-visible{outline:2px solid #fff;outline-offset:3px}
+footer{margin-top:34px;font-size:13px;color:#6c7872}footer a{color:#8da095}
+</style>
+</head>
+<body>
+<div class="box">
+<span class="tag">به‌زودی</span>
+<h1>چیز تازه‌ای در راه است</h1>
+<p>در حال آماده‌سازی سایت جدید هستیم. برای خبر شدن از روز راه‌اندازی ما را دنبال کنید.</p>
+<div class="cd" id="cd" data-launch="2027-03-21T09:00:00+03:30" hidden>
+<div><b id="d">۰</b><span>روز</span></div><div><b id="h">۰</b><span>ساعت</span></div><div><b id="m">۰</b><span>دقیقه</span></div><div><b id="s">۰</b><span>ثانیه</span></div>
+</div>
+<a class="btn" href="https://t.me/your_channel">دنبال کردن در تلگرام</a>
+<footer>ساخته‌شده با قالب رایگان <a href="https://kngdw.surge.sh">KNGDW</a></footer>
+</div>
+<script>
+(function(){
+var el=document.getElementById('cd'),t=Date.parse(el.dataset.launch);
+if(isNaN(t)||t<=Date.now())return;
+el.hidden=false;
+var fa=new Intl.NumberFormat('fa-IR');
+function tick(){
+var d=Math.max(0,t-Date.now()),s=Math.floor(d/1000);
+document.getElementById('d').textContent=fa.format(Math.floor(s/86400));
+document.getElementById('h').textContent=fa.format(Math.floor(s%86400/3600));
+document.getElementById('m').textContent=fa.format(Math.floor(s%3600/60));
+document.getElementById('s').textContent=fa.format(s%60);
+if(d<=0)clearInterval(i);
+}
+var i=setInterval(tick,1000);tick();
+})();
+</script>
+</body>
+</html>
