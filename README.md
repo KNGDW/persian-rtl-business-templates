@@ -23,6 +23,12 @@
 
 > This repo is the showcase plus **free samples** (MIT). The paid products are delivered as ZIP files via Telegram and are **not** in this repo.
 
+## News
+
+**Don’t look like everyone else** — New showcase video: RTL-first websites in the KNGDW format (3D device mockup + typography). Landing page from $119, business site from $299, online store from $599. You own the files. Start from the MIT samples in `free/`.
+
+Live site: https://kngdw.surge.sh · Channel: https://t.me/KNGDW · Order bot: https://t.me/KNGDWorderbot
+
 ## Products
 
 Every product has a **free live demo**. Prices are in Iranian toman (card-to-card) or USDT for buyers outside Iran.
@@ -106,6 +112,12 @@ Prefer a single download? Get the **Free Starter Kit** (all of the above in one 
 - فونت وزیرمتن داخل بسته است (مجوز SIL OFL)، بدون نیاز به CDN خارجی
 - اطلاعات شما در مرورگر خودتان می‌ماند
 - هر محصول پیش‌نمایش زنده رایگان دارد: **https://kngdw.surge.sh**
+
+## تازه
+
+**سایتت شبیه بقیه نباشه** — ویدیوی معرفی سایت‌های راست‌چین KNGDW: صفحه فرود از ۱۱۹ دلار، سایت کسب‌وکار از ۲۹۹، فروشگاه از ۵۹۹. فایل‌ها مال شماست. می‌توانید از نمونه‌های MIT پوشه‌ی `free/` شروع کنید.
+
+سایت: https://kngdw.surge.sh · کانال: https://t.me/KNGDW · ربات سفارش: https://t.me/KNGDWorderbot
 
 ## محصولات و قیمت‌ها
 
